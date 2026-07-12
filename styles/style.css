@@ -26,7 +26,6 @@ main{
     position: absolute;
     top: 50%;
     left: 50%;
-    transform: translate(-50%, -50%);
     overflow: hidden;
     background-color: white;
     width: 250px;
@@ -36,6 +35,7 @@ main{
 
     transition: width 1s height 1s;
     transition-timing-function: ease;
+    transform: translate(-50%, -50%);
 }
 
 #login > #imagem{
@@ -62,15 +62,38 @@ main{
 
 form > div.campo{
     background-color: var(--lilas);
+    
     display: block;
     width: 100%;
     height: 40px;
-    border-radius: 5px;
+    border-radius: 8px;
     margin: 5px 0px;
 }
 
 form label{
     display: none;
+}
+
+.campo > span{
+    color: white;
+    font-size: 2em;
+    width: 40px;
+    padding: 5px;
+}
+
+.campo > input{
+    background-color: #65c8c5;
+    font-size: 1em;
+    width: 80.7%;
+    height: 100%;
+    border: 0px;
+    border-radius: 8px;
+    padding: 1px;
+    transform: translateY(-10px);
+}
+
+.campo > input:focus-within{
+    background-color: white;
 }
 
 form > div > input[type=submit]{
@@ -108,5 +131,3 @@ form > div > a.botao{
 form > div > a.botao:hover{
     background-color: #6cd3cf;
 }
-
-f
